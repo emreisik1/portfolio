@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 40" width="150" height="40">
+  <g transform="translate(20 20)" stroke="#0a0a0a" stroke-width="2" fill="none">
+    <ellipse rx="14" ry="5"/>
+    <ellipse rx="14" ry="5" transform="rotate(60)"/>
+    <ellipse rx="14" ry="5" transform="rotate(-60)"/>
+    <circle r="3" fill="#0a0a0a" stroke="none"/>
+  </g>
+  <text x="46" y="28" font-family="Geist, sans-serif" font-size="22" font-weight="700" fill="#0a0a0a">React</text>
+</svg>

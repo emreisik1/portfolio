@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40" width="200" height="40">
+  <rect x="2" y="6" width="28" height="28" rx="4" fill="#0a0a0a"/>
+  <text x="6" y="27" font-family="Geist Mono, monospace" font-size="18" font-weight="700" fill="#ffffff">TS</text>
+  <text x="38" y="28" font-family="Geist, sans-serif" font-size="22" font-weight="700" fill="#0a0a0a">TypeScript</text>
+</svg>
