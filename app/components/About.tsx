@@ -79,7 +79,13 @@ export default function About({ tabs }: Props) {
             className="absolute left-3 top-0 h-full w-px bg-[color:var(--border)] md:left-1/2 md:-translate-x-1/2"
           />
 
-          <ul className="relative space-y-8 md:space-y-0 md:-space-y-8">
+          <motion.ul
+            key={active?.id}
+            variants={staggerContainer}
+            initial="hidden"
+            animate="visible"
+            className="relative space-y-8 md:space-y-0 md:-space-y-8"
+          >
             {(active?.entries ?? []).map((entry, i) => {
               const isRight = i % 2 === 1;
               return (
@@ -139,7 +145,7 @@ export default function About({ tabs }: Props) {
                 </motion.li>
               );
             })}
-          </ul>
+          </motion.ul>
         </div>
       </motion.div>
     </section>
